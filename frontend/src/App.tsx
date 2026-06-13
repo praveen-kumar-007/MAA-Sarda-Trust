@@ -12,7 +12,8 @@ function App() {
   return (
     <Router>
       <Header />
-      <main className="pt-20 min-h-screen">
+
+      <main className="pt-28 min-h-screen bg-slate-50 dark:bg-slate-950">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
@@ -22,9 +23,11 @@ function App() {
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>
+
       <Footer />
     </Router>
   );
 }
+
 
 export default App;

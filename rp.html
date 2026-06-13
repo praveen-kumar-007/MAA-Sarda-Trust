@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riddhi Priya — Executive Curriculum Vitae</title>
+    <style>
+        /* --------------------------------------------------------------------------
+           PREMIUM TYPOGRAPHY & RIGID DESIGN SYSTEM
+        -------------------------------------------------------------------------- */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap');
+
+        :root {
+            --primary-navy: #0F172A;
+            /* Deep Executive Navy */
+            --accent-blue: #1E40AF;
+            /* High-Contrast Corporate Blue */
+            --text-dark: #1E293B;
+            /* Solid Charcoal for High-Readability Body */
+            --text-muted: #475569;
+            /* Slate Sub-Headers */
+            --border-slate: #0F172A;
+            /* Rigid Structural Rule Alignment Color */
+            --font-head: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        /* --------------------------------------------------------------------------
+           CORE CSS RESETS & AIR-TIGHT BOX MODELING
+        -------------------------------------------------------------------------- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: #0F172A;
+            /* Slate canvas backdrop for web preview screen */
+            line-height: 1.45;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            padding: 30px 20px;
+        }
+
+        /* Precision Engineered A4 Document Container Layer */
+        .cv-document-container {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background-color: #FFFFFF;
+            padding: 16mm 16mm;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            position: relative;
+        }
+
+        /* --------------------------------------------------------------------------
+           RIGID MULTI-COLUMN TYPE LAYOUT GRID
+        -------------------------------------------------------------------------- */
+        .master-layout-grid {
+            display: grid;
+            grid-template-columns: 130px 12px 1fr;
+            align-items: top;
+            margin-bottom: 12px;
+            /* Compressed micro-gap between layout blocks */
+        }
+
+        .grid-left-axis {
+            font-family: var(--font-head);
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--primary-navy);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-top: 1px;
+            user-select: none;
+            white-space: nowrap;
+        }
+
+        .grid-spacer {
+            /* Hard geometric baseline locking spacer column */
+            position: relative;
+        }
+
+        .grid-right-content {
+            position: relative;
+        }
+
+        /* --------------------------------------------------------------------------
+           EXECUTIVE CENTERED IDENTITY ARCHITECTURE
+        -------------------------------------------------------------------------- */
+        .header-identity-centered {
+            text-align: center;
+            margin-bottom: 16px;
+            border-bottom: 1px solid #E2E8F0;
+            padding-bottom: 12px;
+        }
+
+        .candidate-master-name {
+            font-family: var(--font-head);
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.1;
+            letter-spacing: -0.5px;
+            text-transform: uppercase;
+        }
+
+        .candidate-master-subtitle {
+            font-family: var(--font-head);
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-top: 3px;
+            margin-bottom: 10px;
+        }
+
+        /* Micro-Matrix Center Contact Block */
+        .contact-inline-matrix {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .matrix-cell {
+            font-size: 11px;
+            color: var(--text-dark);
+        }
+
+        .matrix-cell-label {
+            font-weight: 700;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            margin-right: 4px;
+            letter-spacing: 0.5px;
+        }
+
+        /* --------------------------------------------------------------------------
+           FLAWLESS PREMIUM STRUCTURAL SECTION DIVIDERS
+        -------------------------------------------------------------------------- */
+        .section-divider-row {
+            display: grid;
+            grid-template-columns: 130px 12px 1fr;
+            align-items: center;
+            margin-top: 14px;
+            margin-bottom: 10px;
+            page-break-inside: avoid;
+        }
+
+        .divider-axis-title {
+            font-family: var(--font-head);
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .divider-solid-line {
+            height: 1px;
+            background-color: var(--border-slate);
+        }
+
+        /* --------------------------------------------------------------------------
+           TIMELINE ENTRY GRAPHICS & RECORDS SYSTEM
+        -------------------------------------------------------------------------- */
+        .profile-statement-text {
+            font-size: 12px;
+            color: var(--text-dark);
+            text-align: justify;
+            line-height: 1.5;
+        }
+
+        /* Nested Timeline Inner Row Mapping */
+        .timeline-entry-row {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            margin-bottom: 12px;
+            page-break-inside: avoid;
+        }
+
+        .timeline-entry-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-temporal-axis {
+            font-family: var(--font-body);
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--accent-blue);
+            line-height: 1.3;
+            padding-top: 1px;
+        }
+
+        .entry-block-core {
+            padding-left: 0px;
+        }
+
+        .entry-core-title {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--primary-navy);
+            line-height: 1.3;
+        }
+
+        .entry-core-institution {
+            font-size: 11.5px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-top: 1px;
+            margin-bottom: 4px;
+            font-style: italic;
+        }
+
+        /* High-Density Structural Bullets */
+        .entry-bullet-record {
+            list-style: none;
+            margin-top: 3px;
+        }
+
+        .entry-bullet-record li {
+            font-size: 11.5px;
+            position: relative;
+            padding-left: 12px;
+            margin-bottom: 3px;
+            color: var(--text-dark);
+            text-align: justify;
+            line-height: 1.45;
+        }
+
+        .entry-bullet-record li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: -1px;
+            color: var(--accent-blue);
+            font-size: 8px;
+        }
+
+        /* Engineered Precision Structural Matrices (Solves wrapping issues in image_ee619d.png) */
+        .aligned-specs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px 24px;
+        }
+
+        .specs-block {
+            display: grid;
+            grid-template-columns: 105px 1fr;
+            align-items: top;
+            font-size: 12px;
+            line-height: 1.45;
+        }
+
+        .specs-title {
+            font-weight: 700;
+            color: var(--primary-navy);
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 0.3px;
+        }
+
+        .specs-value {
+            color: var(--text-dark);
+        }
+
+        .premium-bullet-list {
+            list-style: none;
+        }
+
+        .premium-bullet-list li {
+            font-size: 12px;
+            position: relative;
+            padding-left: 14px;
+            margin-bottom: 4px;
+            color: var(--text-dark);
+            line-height: 1.45;
+        }
+
+        .premium-bullet-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--accent-blue);
+            font-weight: bold;
+        }
+
+        /* --------------------------------------------------------------------------
+           WEB-ONLY INTERACTION CONTROL BAR
+        -------------------------------------------------------------------------- */
+        .web-utility-bar {
+            width: 210mm;
+            margin: 0 auto 12px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .utility-branding-tag {
+            color: #94A3B8;
+            font-family: var(--font-head);
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .utility-action-btn {
+            background-color: var(--accent-blue);
+            color: #FFFFFF;
+            border: none;
+            padding: 6px 14px;
+            font-family: var(--font-head);
+            font-size: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            border-radius: 2px;
+            transition: background 0.15s ease-in-out;
+        }
+
+        .utility-action-btn:hover {
+            background-color: #1D4ED8;
+        }
+
+        /* --------------------------------------------------------------------------
+           A4 EXPORT PRINT ENGINE SPECIFICATIONS
+        -------------------------------------------------------------------------- */
+        @media print {
+            body {
+                background-color: #FFFFFF !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+
+            .web-utility-bar {
+                display: none !important;
+            }
+
+            .cv-document-container {
+                width: 100% !important;
+                min-height: 0 !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+
+            .section-divider-row,
+            .timeline-entry-row {
+                page-break-inside: avoid !important;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 14mm 14mm 14mm 14mm;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- UTILITY CONTROL BOARD -->
+    <div class="web-utility-bar">
+        <div class="utility-branding-tag">System Format Standard: Verified Professional Layout</div>
+        <button class="utility-action-btn" onclick="window.print()">Print Executive CV / Save PDF</button>
+    </div>
+
+    <!-- DOCUMENT MATRIX CANVAS -->
+    <div class="cv-document-container">
+
+        <!-- CENTER ALIGNED IDENTITY HEADER SECTION -->
+        <div class="header-identity-centered">
+            <h1 class="candidate-master-name">Riddhi Priya</h1>
+            <div class="candidate-master-subtitle">Electronics &amp; Communication Engineer</div>
+
+            <div class="contact-inline-matrix">
+                <div class="matrix-cell">
+                    <span class="matrix-cell-label">Email:</span>
+                    <span>riddhipriya.srra@gmail.com</span>
+                </div>
+                <div class="matrix-cell">
+                    <span class="matrix-cell-label">Phone:</span>
+                    <span>+91 7970471514</span>
+                </div>
+                <div class="matrix-cell">
+                    <span class="matrix-cell-label">Location:</span>
+                    <span>Dhanbad, Jharkhand, India</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROFILE OBJECTIVE BLOCK -->
+        <div class="section-divider-row">
+            <div class="divider-axis-title">Objective</div>
+            <div class="grid-spacer"></div>
+            <div class="divider-solid-line"></div>
+        </div>
+
+        <div class="master-layout-grid">
+            <div class="grid-left-axis">Profile</div>
+            <div class="grid-spacer"></div>
+            <div class="grid-right-content">
+                <p class="profile-statement-text">
+                    Electronics and Communication Engineering graduate with verified industrial exposure spanning
+                    locomotive systems diagnostics, precision PCB engineering processes, modern ICT implementations, and
+                    core electrical frameworks. Possesses hands-on competence in advanced system benchmarking,
+                    failure-mode isolation, component level diagnostics, and industrial safety compliance protocols.
+                    Poised to deliver immediately inside technical operations environments as a Graduate Engineer
+                    Trainee (GET), Core Electronics Engineer, or Production Systems Specialist.
+                </p>
+            </div>
+        </div>
+
+        <!-- INDUSTRIAL EXPERIENCE BLOCK -->
+        <div class="section-divider-row">
+            <div class="divider-axis-title">Experience</div>
+            <div class="grid-spacer"></div>
+            <div class="divider-solid-line"></div>
+        </div>
+
+        <div class="master-layout-grid">
+            <div class="grid-left-axis">History &amp; Training</div>
+            <div class="grid-spacer"></div>
+            <div class="grid-right-content">
+
+                <!-- Timeline Record 1 -->
+                <div class="timeline-entry-row">
+                    <div class="entry-temporal-axis">Oct 2022 —<br>Jan 2023</div>
+                    <div class="entry-block-core">
+                        <div class="entry-core-title">PCB Assembly Operator (NSQF Level-4)</div>
+                        <div class="entry-core-institution">Oceans Assessors Guild Pvt. Ltd.</div>
+                        <ul class="entry-bullet-record">
+                            <li>Completed comprehensive operational certification track with an exceptional Grade A
+                                evaluation standing.</li>
+                            <li>Executed end-to-end component population routines, alignment configurations, and
+                                micro-soldering procedures on multi-layer substrate architectures.</li>
+                            <li>Enforced QA/QC evaluation criteria over localized systems arrays to verify complete
+                                fidelity to strict blueprint operational maps.</li>
+                            <li>Mastered fine precision assembly protocols, schematic tracing loops, and preventative
+                                board defect mitigation strategies.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Record 2 -->
+                <div class="timeline-entry-row">
+                    <div class="entry-temporal-axis">Aug 2022 —<br>Aug 2022</div>
+                    <div class="entry-block-core">
+                        <div class="entry-core-title">Industrial Trainee Engineering Corps</div>
+                        <div class="entry-core-institution">Electric Loco Shed (ELS), East Central Railway — Gomoh, JH
+                        </div>
+                        <ul class="entry-bullet-record">
+                            <li>Collaborated alongside senior rolling stock systems specialists during critical
+                                high-voltage component inspections and functional testing matrices.</li>
+                            <li>Observed state-space fault analysis routines, automated signal logging assessments, and
+                                line troubleshooting configurations.</li>
+                            <li>Studied high-voltage protection mechanics, structural system insulation, and overarching
+                                power routing infrastructure.</li>
+                            <li>Analyzed heavy railway industrial electrical drive protocols, high-output traction
+                                controls, and system telemetry tracking arrays.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Record 3 -->
+                <div class="timeline-entry-row">
+                    <div class="entry-temporal-axis">Jun 2024 —<br>Jul 2024</div>
+                    <div class="entry-block-core">
+                        <div class="entry-core-title">Vocational Engineering Trainee (ICT Focus)</div>
+                        <div class="entry-core-institution">DesignTech, Siemens Technical Skill Development Institute —
+                            Dhanbad, JH</div>
+                        <ul class="entry-bullet-record">
+                            <li>Completed intensive applied engineering training cycles focusing on integrated modern
+                                ICT communication standards and advanced solid-state electronics.</li>
+                            <li>Conferred the official Certificate of Merit following outstanding technical performance
+                                appraisals and lab project defenses.</li>
+                            <li>Developed proficiency in micro-tier diagnostic tracking, circuit schematic evaluations,
+                                and integrated firmware test operations.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ACADEMIC FORMATION BLOCK -->
+        <div class="section-divider-row">
+            <div class="divider-axis-title">Education</div>
+            <div class="grid-spacer"></div>
+            <div class="divider-solid-line"></div>
+        </div>
+
+        <div class="master-layout-grid">
+            <div class="grid-left-axis">Timeline</div>
+            <div class="grid-spacer"></div>
+            <div class="grid-right-content">
+
+                <!-- Education Row 1 -->
+                <div class="timeline-entry-row" style="margin-bottom: 8px;">
+                    <div class="entry-temporal-axis">2023 — 2026</div>
+                    <div class="entry-block-core">
+                        <div class="entry-core-title">Bachelor of Technology (B.Tech.)</div>
+                        <div class="entry-core-institution" style="margin-bottom: 0;">Electronics and Communication
+                            Engineering — Guru Gobind Singh Educational Society's Technical Campus, Bokaro</div>
+                    </div>
+                </div>
+
+                <!-- Education Row 2 -->
+                <div class="timeline-entry-row">
+                    <div class="entry-temporal-axis">2020 — 2023</div>
+                    <div class="entry-block-core">
+                        <div class="entry-core-title">Diploma in Engineering</div>
+                        <div class="entry-core-institution" style="margin-bottom: 0;">Electronics and Communication
+                            Engineering — Government Women's Polytechnic, Bokaro</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CORE COMPETENCIES MATRIX -->
+        <div class="section-divider-row">
+            <div class="divider-axis-title">Competencies</div>
+            <div class="grid-spacer"></div>
+            <div class="divider-solid-line"></div>
+        </div>
+
+        <div class="master-layout-grid">
+            <div class="grid-left-axis">Skills Matrix</div>
+            <div class="grid-spacer"></div>
+            <div class="grid-right-content">
+                <div class="aligned-specs-grid">
+                    <div class="specs-block">
+                        <div class="specs-title">Electronics:</div>
+                        <div class="specs-value">Solid-State Circuits, Signal Analysis, PCB Assembly, VLSI Principles
+                        </div>
+                    </div>
+                    <div class="specs-block">
+                        <div class="specs-title">Operations:</div>
+                        <div class="specs-value">System Diagnostics, Hardware Troubleshooting, Quality Control</div>
+                    </div>
+                    <div class="specs-block">
+                        <div class="specs-title">Software:</div>
+                        <div class="specs-value">Python Programming (Basic), Microsoft Office Suite Ecosystem</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACCREDITATIONS SECTION -->
+        <div class="section-divider-row">
+            <div class="divider-axis-title">Credentials</div>
+            <div class="grid-spacer"></div>
+            <div class="divider-solid-line"></div>
+        </div>
+
+        <div class="master-layout-grid">
+            <div class="grid-left-axis">Certifications</div>
+            <div class="grid-spacer"></div>
+            <div class="grid-right-content">
+                <ul class="premium-bullet-list">
+                    <li>National Skills Qualifications Framework (NSQF) Level-4 — Certified PCB Operator</li>
+                    <li>Electronics ICT Professional Certification Accreditation</li>
+                    <li>Electronics Home Foundation Applied Systems Engineering Diploma</li>
+                    <li>Industrial Systems Operations Endorsement — East Central Railway Fleet Command</li>
+                    <li>Siemens Skill Development Center Academic Certificate of Merit</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- RE-ENGINEERED AUXILIARY SECTION (Solves the structural spacing issues) -->
+        <div class="section-divider-row">
+            <div class="divider-axis-title">Auxiliary</div>
+            <div class="grid-spacer"></div>
+            <div class="divider-solid-line"></div>
+        </div>
+
+        <div class="master-layout-grid">
+            <div class="grid-left-axis">Metrics</div>
+            <div class="grid-spacer"></div>
+            <div class="grid-right-content">
+                <div class="aligned-specs-grid">
+                    <div class="specs-block">
+                        <div class="specs-title">Languages:</div>
+                        <div class="specs-value">English (Professional), Hindi (Native)</div>
+                    </div>
+                    <div class="specs-block">
+                        <div class="specs-title">Interests:</div>
+                        <div class="specs-value">Industrial Hardware, Applied Audio Systems</div>
+                    </div>
+                    <div class="specs-block">
+                        <div class="specs-title">Mobility:</div>
+                        <div class="specs-value">Fully Open to Relocation within India</div>
+                    </div>
+                    <div class="specs-block">
+                        <div class="specs-title">Activities:</div>
+                        <div class="specs-value">Technology Tracking, Prototype Engineering</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
