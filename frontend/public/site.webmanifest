@@ -1,0 +1,17 @@
+{
+  "name": "MAA SARDA Charitable Trust",
+  "short_name": "MAA SARDA Trust",
+  "description": "Registered charitable trust in Dhanbad, Jharkhand — healthcare, education, nutrition, and women empowerment.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2185C5",
+  "icons": [
+    {
+      "src": "/maa-sarda-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

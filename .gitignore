@@ -1,0 +1,9 @@
+# Dependency Folders
+node_modules/
+dist/
+build/
+.env
+data/contacts.json
+.vscode/
+.DS_Store
+*.log
